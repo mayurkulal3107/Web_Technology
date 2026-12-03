@@ -19,7 +19,7 @@ h3 {
     margin-bottom: 10px;
 }
 
-p.highlight {
+.highlight {
     background-color: #ffeb3b;
     font-weight: bold;
     padding: 10px;
